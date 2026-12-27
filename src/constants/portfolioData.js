@@ -113,7 +113,7 @@ export const PORTFOLIO_DATA = {
     {
       id: "proj-1",
       title: "College Lost And Found Management System",
-      period: "July 2026 - Present",
+      period: "June 2026 - Aug 2026",
       description:
         "Developed a comprehensive campus Lost and Found platform helping students easily report, search, and recover lost items on campus.",
       tech: ["React", "Node.js", "Express", "MongoDB", "Jina AI"],
@@ -123,7 +123,7 @@ export const PORTFOLIO_DATA = {
     {
       id: "proj-2",
       title: "AI Legal Advisor ChatBot",
-      period: "May 2026 - July 2026",
+      period: "May 2026 - June 2026",
       description:
         "Built a full-stack AI-powered legal assistance chatbot delivering instant, intelligent legal guidance and query analysis.",
       tech: ["React", "Node.js", "Express", "Grok AI"],
@@ -133,7 +133,7 @@ export const PORTFOLIO_DATA = {
     {
       id: "proj-3",
       title: "PayFlow - Simulated Digital Wallet",
-      period: "2026",
+      period: "Sep 2026 - Nov 2026",
       description:
         "Built a full-stack, closed-loop digital wallet featuring JWT authentication, atomic MongoDB transactions, idempotent P2P transfers, ledger-based accounting, and advisory risk flags.",
       tech: ["React", "Node.js", "Express", "MongoDB", "JWT", "Docker"],
@@ -143,7 +143,7 @@ export const PORTFOLIO_DATA = {
     {
       id: "proj-4",
       title: "Spotter AI - Weather-Aware Truck Routing",
-      period: "2026",
+      period: "Nov 2025 - Dec 2025 ",
       description:
         "Developed a full-stack commercial routing app that evaluates 3 alternative corridors against ETA-synchronized Open-Meteo forecasts, load-weight risk rules, and a 48-hour MapLibre heatmap.",
       tech: ["React", "Django", "DRF", "MapLibre GL", "Tailwind CSS"],
