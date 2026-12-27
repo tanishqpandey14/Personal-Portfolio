@@ -131,20 +131,22 @@ export const PORTFOLIO_DATA = {
       liveUrl: "https://ai-legal-advisor-six.vercel.app/",
     },
     {
+      id: "proj-3",
       title: "PayFlow - Simulated Digital Wallet",
-      date: "2026",
+      period: "2026",
       description:
         "Built a full-stack, closed-loop digital wallet featuring JWT authentication, atomic MongoDB transactions, idempotent P2P transfers, ledger-based accounting, and advisory risk flags.",
-      techStack: ["React", "Node.js", "Express", "MongoDB", "JWT", "Docker"],
+      tech: ["React", "Node.js", "Express", "MongoDB", "JWT", "Docker"],
       githubUrl: "https://github.com/tanishqpandey14/PayFlow",
       liveUrl: "https://payflow-omega-wheat.vercel.app/login",
     },
     {
+      id: "proj-4",
       title: "Spotter AI - Weather-Aware Truck Routing",
-      date: "2026",
+      period: "2026",
       description:
         "Developed a full-stack commercial routing app that evaluates 3 alternative corridors against ETA-synchronized Open-Meteo forecasts, load-weight risk rules, and a 48-hour MapLibre heatmap.",
-      techStack: ["React", "Django", "DRF", "MapLibre GL", "Tailwind CSS"],
+      tech: ["React", "Django", "DRF", "MapLibre GL", "Tailwind CSS"],
       githubUrl: "https://github.com/tanishqpandey14/Spotter-AI",
       liveUrl: "https://ena-assignment.vercel.app/",
     },
