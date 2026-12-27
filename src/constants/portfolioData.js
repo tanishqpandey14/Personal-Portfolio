@@ -130,12 +130,31 @@ export const PORTFOLIO_DATA = {
       githubUrl: "https://github.com/tanishqpandey14/AI-legal-advisor",
       liveUrl: "https://ai-legal-advisor-six.vercel.app/",
     },
+    {
+      title: "PayFlow - Simulated Digital Wallet",
+      date: "2026",
+      description:
+        "Built a full-stack, closed-loop digital wallet featuring JWT authentication, atomic MongoDB transactions, idempotent P2P transfers, ledger-based accounting, and advisory risk flags.",
+      techStack: ["React", "Node.js", "Express", "MongoDB", "JWT", "Docker"],
+      githubUrl: "https://github.com/tanishqpandey14/PayFlow",
+      liveUrl: "https://payflow-omega-wheat.vercel.app/login",
+    },
+    {
+      title: "Spotter AI - Weather-Aware Truck Routing",
+      date: "2026",
+      description:
+        "Developed a full-stack commercial routing app that evaluates 3 alternative corridors against ETA-synchronized Open-Meteo forecasts, load-weight risk rules, and a 48-hour MapLibre heatmap.",
+      techStack: ["React", "Django", "DRF", "MapLibre GL", "Tailwind CSS"],
+      githubUrl: "https://github.com/tanishqpandey14/Spotter-AI",
+      liveUrl: "https://ena-assignment.vercel.app/",
+    },
   ],
   // `icon` must be one of: "users", "trophy", "heart", "ball", "code", "mic", "guitar", "music"
   // `position` (optional) is shown as a large placing on the card, e.g. "1st"
   extracurricular: {
     heading: "Extracurricular",
-    subheading: "Music is my other language: I play guitar and compete on stage.",
+    subheading:
+      "Music is my other language: I play guitar and compete on stage.",
     items: [
       {
         id: "extra-guitar",
